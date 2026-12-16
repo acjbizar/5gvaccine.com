@@ -6,13 +6,20 @@
     "display": "fullscreen",
     "icons": [
         {
-        "src": "https://5gvaccine.com/apple-touch-icon.png"
+            "src": "https://5gvaccine.com/apple-touch-icon.png",
+            "sizes": "512x512",
+            "type": "image/png"
         },
         {
-        "src": "https://5gvaccine.com/favicon.ico"
+            "src": "https://5gvaccine.com/favicon.ico",
+            "sizes": "16x16",
+            "type": "image/x-icon"
         }
     ],
     "scope": "/",
     "id": "https://5gvaccine.com/",
-    "theme_color": "black"
+    "theme_color": "#000000",
+    "description": "Conceptual Internet artwork from 2021, presenting a satirical question about 5G and vaccination as a false choice.",
+    "start_url": "/",
+    "background_color": "#ff9800"
 }
